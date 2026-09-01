@@ -1,0 +1,10 @@
+module github.com/tonymora/claude-token-management
+
+go 1.22
+
+require (
+	github.com/fsnotify/fsnotify v1.7.0
+	github.com/godbus/dbus/v5 v5.1.0
+)
+
+require golang.org/x/sys v0.4.0 // indirect

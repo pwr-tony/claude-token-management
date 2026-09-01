@@ -1,0 +1,54 @@
+/* Claude Token Monitor Extension Styles */
+
+.claude-token-box {
+    spacing: 4px;
+    padding: 0 4px;
+}
+
+.claude-icon {
+    icon-size: 16px;
+}
+
+.claude-progress-container {
+    margin: 0 4px;
+}
+
+.claude-progress-bg {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 3px;
+    width: 40px;
+    height: 8px;
+}
+
+.claude-progress-fill {
+    background-color: #da7756;
+    border-radius: 3px;
+    height: 8px;
+    transition: width 300ms ease-out;
+}
+
+.claude-progress-fill.warning {
+    background-color: #f5a623;
+}
+
+.claude-progress-fill.critical {
+    background-color: #e53935;
+}
+
+.claude-percentage-label {
+    font-size: 11px;
+    font-weight: 500;
+    margin-left: 4px;
+    min-width: 28px;
+    text-align: right;
+}
+
+/* Popup menu styles */
+.claude-menu-header {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.claude-menu-item {
+    padding: 8px 12px;
+}
